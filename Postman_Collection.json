@@ -186,7 +186,7 @@
   "variable": [
     {
       "key": "base_url",
-      "value": "http://localhost:5000/api",
+      "value": "https://gen-ai-backend-e331.onrender.com/api",
       "type": "string"
     }
   ]

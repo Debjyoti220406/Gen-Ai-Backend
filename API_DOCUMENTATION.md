@@ -2,7 +2,7 @@
 
 ## Base URL
 ```
-http://localhost:5000/api
+http://host:5000/api
 ```
 
 ## Authentication
@@ -76,7 +76,7 @@ POST /auth/register
 
 **cURL Example:**
 ```bash
-curl -X POST http://localhost:5000/api/auth/register \
+curl -X POST http://host:5000/api/auth/register \
   -H "Content-Type: application/json" \
   -d '{
     "name": "John Doe",
@@ -136,7 +136,7 @@ POST /auth/login
 
 **cURL Example:**
 ```bash
-curl -X POST http://localhost:5000/api/auth/login \
+curl -X POST http://host:5000/api/auth/login \
   -H "Content-Type: application/json" \
   -d '{
     "email": "john@example.com",
@@ -172,7 +172,7 @@ POST /auth/logout
 
 **cURL Example:**
 ```bash
-curl -X POST http://localhost:5000/api/auth/logout \
+curl -X POST http://host:5000/api/auth/logout \
   -b cookies.txt
 ```
 
@@ -215,7 +215,7 @@ GET /auth/me
 
 **cURL Example:**
 ```bash
-curl -X GET http://localhost:5000/api/auth/me \
+curl -X GET http://host:5000/api/auth/me \
   -b cookies.txt
 ```
 
@@ -272,7 +272,7 @@ PATCH /auth/change-password
 
 **cURL Example:**
 ```bash
-curl -X PATCH http://localhost:5000/api/auth/change-password \
+curl -X PATCH http://host:5000/api/auth/change-password \
   -H "Content-Type: application/json" \
   -b cookies.txt \
   -d '{
@@ -325,7 +325,7 @@ GET /ai/providers
 
 **cURL Example:**
 ```bash
-curl -X GET http://localhost:5000/api/ai/providers
+curl -X GET http://host:5000/api/ai/providers
 ```
 
 ---
@@ -403,7 +403,7 @@ POST /ai/chat
 
 **Basic request with Ollama:**
 ```bash
-curl -X POST http://localhost:5000/api/ai/chat \
+curl -X POST http://host:5000/api/ai/chat \
   -H "Content-Type: application/json" \
   -b cookies.txt \
   -d '{
@@ -414,7 +414,7 @@ curl -X POST http://localhost:5000/api/ai/chat \
 
 **Advanced request with Sarvam:**
 ```bash
-curl -X POST http://localhost:5000/api/ai/chat \
+curl -X POST http://host:5000/api/ai/chat \
   -H "Content-Type: application/json" \
   -b cookies.txt \
   -d '{
@@ -430,7 +430,7 @@ curl -X POST http://localhost:5000/api/ai/chat \
 
 **Request with Grok:**
 ```bash
-curl -X POST http://localhost:5000/api/ai/chat \
+curl -X POST http://host:5000/api/ai/chat \
   -H "Content-Type: application/json" \
   -b cookies.txt \
   -d '{
@@ -497,7 +497,7 @@ curl -X POST http://localhost:5000/api/ai/chat \
 
 1. **Register a new user:**
 ```bash
-curl -X POST http://localhost:5000/api/auth/register \
+curl -X POST http://host:5000/api/auth/register \
   -H "Content-Type: application/json" \
   -d '{
     "name": "Alice Smith",
@@ -509,12 +509,12 @@ curl -X POST http://localhost:5000/api/auth/register \
 
 2. **Check available AI providers:**
 ```bash
-curl -X GET http://localhost:5000/api/ai/providers
+curl -X GET http://host:5000/api/ai/providers
 ```
 
 3. **Chat with AI (authenticated):**
 ```bash
-curl -X POST http://localhost:5000/api/ai/chat \
+curl -X POST http://host:5000/api/ai/chat \
   -H "Content-Type: application/json" \
   -b cookies.txt \
   -d '{
@@ -525,13 +525,13 @@ curl -X POST http://localhost:5000/api/ai/chat \
 
 4. **Get current user info:**
 ```bash
-curl -X GET http://localhost:5000/api/auth/me \
+curl -X GET http://host:5000/api/auth/me \
   -b cookies.txt
 ```
 
 5. **Change password:**
 ```bash
-curl -X PATCH http://localhost:5000/api/auth/change-password \
+curl -X PATCH http://host:5000/api/auth/change-password \
   -H "Content-Type: application/json" \
   -b cookies.txt \
   -d '{
@@ -542,7 +542,7 @@ curl -X PATCH http://localhost:5000/api/auth/change-password \
 
 6. **Logout:**
 ```bash
-curl -X POST http://localhost:5000/api/auth/logout \
+curl -X POST http://host:5000/api/auth/logout \
   -b cookies.txt
 ```
 
